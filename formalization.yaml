@@ -50,7 +50,7 @@ automation:
         hardware: "Windows 32 GB verification workstation + Linux 3-kernel comparator node"
       prompting_notes: "Formalized Beltrami cross-product and Helmholtz-Hodge curl invariance alongside calculus-based 2D geostrophic work/divergence annihilation and unbounded-energy jet witnesses."
   spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on Zenodo at https://doi.org/10.5281/zenodo.25706536 (Concept DOI 10.5281/zenodo.25706535)."
 
 fidelity:
   divergences: "None: directly formalizes 3D Euclidean cross/dot products, Fourier Helmholtz-Hodge projection, and 2D partial derivatives via Mathlib HasDerivAt/deriv."
