@@ -1,0 +1,17 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BeltramiGeostrophicShunt.beltrami",
+    "BeltramiGeostrophicShunt.hodge",
+    "BeltramiGeostrophicShunt.geostrophic",
+    "BeltramiGeostrophicShunt.unbounded_energy",
+    "BeltramiGeostrophicShunt.unified_shunt"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
