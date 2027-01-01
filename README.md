@@ -19,3 +19,7 @@ Unconditional Lean 4.37.1 + Mathlib v4.37.1 formalization (zero sorry, zero nati
 
 - **Foundational Theory:** Aleksei Voskresenskii, *Action Sufficiency, Resource Economy, and Distributed Intelligence*, Zenodo (2026), Concept DOI: [`10.5281/zenodo.25601138`](https://doi.org/10.5281/zenodo.25601138) (`v2`: [`10.5281/zenodo.25689517`](https://doi.org/10.5281/zenodo.25689517)).
 - **Companion Empirical Study:** Multi-buoy 2D ageostrophic storm-surge early warning across `40,944` synchronized hours (`NOAA NDBC` North Pacific array `46050, 46089, 46029, 46041`, `2018–2024`) paired with `t = 0` 3D Navier–Stokes Beltrami–Lamb vortex-stretching diagnostics (`24^3` 3/2-dealiased).
+
+## Independent 3-Kernel Verification
+
+- Verified across `Lean v4.37.1`, `NanoDa`, and `con-ron` via `./scripts/verify-comparator.sh` (compatible with the [Palomar Registry](https://submit.palomar-registry.org/)).
